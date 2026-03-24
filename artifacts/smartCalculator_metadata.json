@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.31+commit.fd3a2265"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"SmartCalculator.sol": "smartCalculator"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"SmartCalculator.sol": {
+			"keccak256": "0x3e031abf339c4e2dcfab7cf19897455b35042b7345c7099dc899df77128c0070",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0352e1d58ad574d2e3a829fa1b159bd8021877e23bc4c8a2e8040d7ec7bc48f9",
+				"dweb:/ipfs/QmXSg2RjNei9eTMbmDV7QrAdGpzxrWE5rxrHY23E58q9hm"
+			]
+		}
+	},
+	"version": 1
+}
